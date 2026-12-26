@@ -1265,3 +1265,101 @@ select {
         gap: 30px;
     }
 }
+
+/* WEBSITE MAINTENANCE */
+
+.maintenance {
+    background: var(--bg-light);
+    border-top: 1px solid var(--border);
+}
+
+.maintenance-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.maintenance-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px 25px;
+    transition: 0.3s;
+}
+
+.maintenance-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(155,140,255,0.5);
+}
+
+.maintenance-featured {
+    border-color: var(--purple);
+    background: linear-gradient(180deg, #1b1b37, #111827);
+}
+
+.maintenance-card h3 {
+    font-family: var(--font-heading);
+    font-size: 23px;
+    margin: 18px 0 10px;
+}
+
+.maintenance-description {
+    color: var(--muted);
+    font-size: 12px;
+    min-height: 48px;
+}
+
+.maintenance-price {
+    font-family: var(--font-heading);
+    font-size: 29px;
+    font-weight: 800;
+    margin-top: 25px;
+}
+
+.maintenance-price span {
+    font-family: var(--font-main);
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.maintenance-card ul {
+    list-style: none;
+    display: grid;
+    gap: 15px;
+    min-height: 155px;
+}
+
+.maintenance-card li {
+    color: #d3d6e0;
+    font-size: 12px;
+}
+
+.maintenance-card li::first-letter {
+    color: var(--purple);
+}
+
+.maintenance-card .price-btn {
+    margin-top: 25px;
+}
+
+.maintenance-featured .price-btn {
+    background: var(--purple);
+    color: #080b14;
+}
+
+@media (max-width: 1000px) {
+    .maintenance-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .maintenance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .maintenance-card ul {
+        min-height: auto;
+    }
+}
